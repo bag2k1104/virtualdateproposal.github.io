@@ -1,0 +1,1611 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    overflow-x:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #ffd6ec 0%,
+        #ffc3e3 30%,
+        #f7b4ff 65%,
+        #cdb7ff 100%
+    );
+
+    color:#4d3158;
+    position:relative;
+}
+
+/* ==========================================
+   BACKGROUND
+========================================== */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+        radial-gradient(circle at top left,
+        rgba(255,255,255,.35),
+        transparent 40%),
+
+        radial-gradient(circle at bottom right,
+        rgba(255,255,255,.30),
+        transparent 35%);
+
+    pointer-events:none;
+    z-index:-2;
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.container{
+
+    width:min(92%,900px);
+
+    min-height:640px;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.30);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.45);
+
+    box-shadow:
+        0 20px 60px rgba(98,54,126,.20);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* ==========================================
+   PAGES
+========================================== */
+
+.page{
+
+    display:none;
+
+    animation:fade .5s ease;
+
+    text-align:center;
+
+}
+
+.page.active{
+
+    display:block;
+
+}
+
+/* ==========================================
+   TYPOGRAPHY
+========================================== */
+
+h1{
+
+    font-size:2.8rem;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    color:#c03f8d;
+
+    line-height:1.2;
+
+}
+
+h2{
+
+    margin-top:25px;
+
+    margin-bottom:20px;
+
+    font-size:1.7rem;
+
+    color:#9146b7;
+
+}
+
+h3{
+
+    font-size:1.3rem;
+
+    margin-bottom:15px;
+
+    color:#ba4386;
+
+}
+
+p{
+
+    font-size:1.08rem;
+
+    line-height:1.8;
+
+    margin:15px 0;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.button-group{
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+}
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-family:inherit;
+
+}
+
+.primary{
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #ff74b4,
+        #ff5ea2
+    );
+
+    color:white;
+
+    font-weight:600;
+
+    font-size:1rem;
+
+    box-shadow:
+        0 10px 25px rgba(255,94,162,.35);
+
+}
+
+.primary:hover{
+
+    transform:
+        translateY(-3px)
+        scale(1.05);
+
+    box-shadow:
+        0 18px 35px rgba(255,94,162,.45);
+
+}
+
+.primary:active{
+
+    transform:scale(.95);
+
+}
+
+.secondary{
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#b54682;
+
+    font-weight:600;
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.secondary:hover{
+
+    transform:
+        translateY(-3px);
+
+}
+
+/* ==========================================
+   DATE PICKER
+========================================== */
+
+.date-picker{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin:45px 0;
+
+}
+
+.date-card{
+
+    cursor:pointer;
+
+}
+
+.date-card input{
+
+    display:none;
+
+}
+
+.date-card span{
+
+    display:block;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    background:white;
+
+    border:3px solid transparent;
+
+    transition:.3s;
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.08);
+
+    font-weight:600;
+
+    line-height:2;
+
+}
+
+.date-card:hover span{
+
+    transform:translateY(-6px);
+
+}
+
+.date-card input:checked + span{
+
+    border-color:#ff5ba5;
+
+    background:#ffe8f5;
+
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.cards{
+
+    margin:40px 0;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:30px;
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:
+        translateY(-10px);
+
+}
+
+.card img{
+
+    width:110px;
+
+    height:110px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    font-size:.97rem;
+
+}
+
+/* ==========================================
+   BIG HEART
+========================================== */
+
+.heart-big{
+
+    font-size:5rem;
+
+    margin-top:40px;
+
+    animation:pulse 2s infinite;
+
+}
+
+/* ==========================================
+   MUSIC BUTTON
+========================================== */
+
+.music-player{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    z-index:100;
+
+}
+
+#musicToggle{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:white;
+
+    font-size:1.4rem;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.15);
+
+}
+
+#musicToggle:hover{
+
+    transform:scale(1.1);
+
+}
+
+/* ==========================================
+   FLOATING HEARTS
+========================================== */
+
+/* #floating-hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+} */
+
+/* ==========================================
+   CONFETTI
+========================================== */
+
+#confetti-container{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:999;
+
+}
+
+/* ==========================================
+   UTILITIES
+========================================== */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+.text-pink{
+
+    color:#ff5aa7;
+
+}
+
+.text-purple{
+
+    color:#8d4cc7;
+
+}
+
+.mt-2{
+
+    margin-top:20px;
+
+}
+
+.mt-3{
+
+    margin-top:30px;
+
+}
+
+.mt-4{
+
+    margin-top:40px;
+
+}
+
+.mb-2{
+
+    margin-bottom:20px;
+
+}
+
+.mb-3{
+
+    margin-bottom:30px;
+
+}
+
+.mb-4{
+
+    margin-bottom:40px;
+
+}
+/* ==========================================
+   PART 2B
+   ANIMATIONS & SPECIAL EFFECTS
+========================================== */
+
+
+/* ==========================================
+   PAGE TRANSITIONS
+========================================== */
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(25px) scale(.98);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+@keyframes fadeOut{
+    from{
+        opacity:1;
+    }
+
+    to{
+        opacity:0;
+    }
+}
+
+
+/* ==========================================
+   HEARTBEAT
+========================================== */
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    25%{
+        transform:scale(1.15);
+    }
+
+    50%{
+        transform:scale(.95);
+    }
+
+    75%{
+        transform:scale(1.12);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+
+/* ==========================================
+   FLOATING HEARTS
+========================================== */
+
+.heart{
+
+    position:absolute;
+
+    bottom:-80px;
+
+    font-size:20px;
+
+    opacity:.85;
+
+    animation:floatHeart linear forwards;
+
+}
+
+@keyframes floatHeart{
+
+    0%{
+
+        transform:
+            translateY(0)
+            scale(.4)
+            rotate(0deg);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:
+            translateY(-120vh)
+            scale(1.3)
+            rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================
+   CONFETTI
+========================================== */
+
+.confetti{
+
+    position:absolute;
+
+    width:12px;
+
+    height:18px;
+
+    border-radius:3px;
+
+    animation:confettiFall linear forwards;
+
+}
+
+@keyframes confettiFall{
+
+    from{
+
+        transform:
+            translateY(-100px)
+            rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:
+            translateY(120vh)
+            rotate(900deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================
+   GLOWING BUTTONS
+========================================== */
+
+.primary{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.primary::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:
+
+        linear-gradient(
+
+            90deg,
+
+            transparent,
+
+            rgba(255,255,255,.65),
+
+            transparent
+
+        );
+
+    transition:.8s;
+
+}
+
+.primary:hover::before{
+
+    left:160%;
+
+}
+
+
+/* ==========================================
+   CARD SHINE
+========================================== */
+
+.card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-150%;
+
+    width:70px;
+
+    height:100%;
+
+    background:
+
+        linear-gradient(
+
+            rgba(255,255,255,0),
+
+            rgba(255,255,255,.65),
+
+            rgba(255,255,255,0)
+
+        );
+
+    transform:skewX(-25deg);
+
+    transition:1s;
+
+}
+
+.card:hover::before{
+
+    left:160%;
+
+}
+
+
+/* ==========================================
+   CARD LIFT
+========================================== */
+
+.card:hover{
+
+    box-shadow:
+
+        0 30px 60px rgba(0,0,0,.12);
+
+}
+
+
+/* ==========================================
+   DATE CARD EFFECT
+========================================== */
+
+.date-card span{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.date-card span::after{
+
+    content:"❤️";
+
+    position:absolute;
+
+    right:15px;
+
+    top:15px;
+
+    opacity:0;
+
+    transition:.3s;
+
+}
+
+.date-card input:checked + span::after{
+
+    opacity:1;
+
+}
+
+
+/* ==========================================
+   HEADING GLOW
+========================================== */
+
+h1{
+
+    animation:titleGlow 3s infinite alternate;
+
+}
+
+@keyframes titleGlow{
+
+    from{
+
+        text-shadow:
+
+            0 0 0px transparent;
+
+    }
+
+    to{
+
+        text-shadow:
+
+            0 0 18px rgba(255,125,190,.45);
+
+    }
+
+}
+
+
+/* ==========================================
+   BIG HEART GLOW
+========================================== */
+
+.heart-big{
+
+    filter:drop-shadow(
+        0 0 18px
+        rgba(255,0,100,.45)
+    );
+
+}
+
+
+/* ==========================================
+   CONTAINER FLOAT
+========================================== */
+
+.container{
+
+    animation:floatContainer 7s ease-in-out infinite;
+
+}
+
+@keyframes floatContainer{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+/* ==========================================
+   BACKGROUND BUBBLES
+========================================== */
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background-image:
+
+        radial-gradient(circle,#ffffff55 2px,transparent 2px);
+
+    background-size:70px 70px;
+
+    opacity:.35;
+
+    animation:bubbles 18s linear infinite;
+
+}
+
+@keyframes bubbles{
+
+    from{
+
+        background-position:0 0;
+
+    }
+
+    to{
+
+        background-position:0 -600px;
+
+    }
+
+}
+
+
+/* ==========================================
+   BUTTON PRESS
+========================================== */
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+
+/* ==========================================
+   IMAGE ANIMATION
+========================================== */
+
+.card img{
+
+    transition:.45s;
+
+}
+
+.card:hover img{
+
+    transform:
+
+        rotate(-6deg)
+        scale(1.12);
+
+}
+
+
+/* ==========================================
+   POP IN
+========================================== */
+
+.pop{
+
+    animation:pop .45s;
+
+}
+
+@keyframes pop{
+
+    0%{
+
+        transform:scale(.5);
+
+        opacity:0;
+
+    }
+
+    80%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+
+/* ==========================================
+   SHAKE
+========================================== */
+
+.shake{
+
+    animation:shake .5s;
+
+}
+
+@keyframes shake{
+
+    0%{transform:translateX(0);}
+    20%{transform:translateX(-8px);}
+    40%{transform:translateX(8px);}
+    60%{transform:translateX(-8px);}
+    80%{transform:translateX(8px);}
+    100%{transform:translateX(0);}
+
+}
+
+
+/* ==========================================
+   BOUNCE
+========================================== */
+
+.bounce{
+
+    animation:bounce .8s;
+
+}
+
+@keyframes bounce{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    30%{
+
+        transform:translateY(-18px);
+
+    }
+
+    55%{
+
+        transform:translateY(0);
+
+    }
+
+    70%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   SPARKLE
+========================================== */
+
+.sparkle{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    background:white;
+
+    animation:sparkle 2s linear infinite;
+
+}
+
+@keyframes sparkle{
+
+    0%{
+
+        transform:scale(0);
+
+        opacity:0;
+
+    }
+
+    40%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:scale(0);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ffe4f3;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff79b8;
+
+    border-radius:100px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff5fa8;
+
+}
+/* ==========================================
+   PART 2C
+   RESPONSIVE DESIGN & FINAL POLISH
+========================================== */
+
+
+/* ==========================================
+   GLOBAL RESPONSIVE IMAGES
+========================================== */
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+
+/* ==========================================
+   SMOOTH SELECTION
+========================================== */
+
+::selection{
+    background:#ff7eb8;
+    color:#fff;
+}
+
+
+/* ==========================================
+   BETTER INPUT TAP HIGHLIGHT
+========================================== */
+
+*{
+    -webkit-tap-highlight-color:transparent;
+}
+
+
+/* ==========================================
+   DESKTOP (1200px+)
+========================================== */
+
+@media (min-width:1200px){
+
+    .container{
+        max-width:950px;
+    }
+
+    h1{
+        font-size:3.2rem;
+    }
+
+    h2{
+        font-size:2rem;
+    }
+
+    p{
+        font-size:1.15rem;
+    }
+
+    .cards{
+        gap:30px;
+    }
+
+}
+
+
+/* ==========================================
+   LAPTOP
+========================================== */
+
+@media (max-width:1024px){
+
+    .container{
+
+        width:94%;
+
+        padding:35px;
+
+    }
+
+    .cards{
+
+        grid-template-columns:repeat(3,1fr);
+
+        gap:18px;
+
+    }
+
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:768px){
+
+    body{
+
+        padding:20px;
+
+        align-items:flex-start;
+
+    }
+
+    .container{
+
+        width:100%;
+
+        min-height:auto;
+
+        margin:20px auto;
+
+        padding:28px;
+
+        border-radius:25px;
+
+    }
+
+    h1{
+
+        font-size:2.2rem;
+
+    }
+
+    h2{
+
+        font-size:1.5rem;
+
+    }
+
+    p{
+
+        font-size:1rem;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .date-picker{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+    body{
+
+        padding:15px;
+
+    }
+
+    .container{
+
+        padding:22px;
+
+        border-radius:22px;
+
+    }
+
+    h1{
+
+        font-size:1.8rem;
+
+        line-height:1.3;
+
+    }
+
+    h2{
+
+        font-size:1.3rem;
+
+    }
+
+    h3{
+
+        font-size:1.15rem;
+
+    }
+
+    p{
+
+        font-size:.95rem;
+
+        line-height:1.7;
+
+    }
+
+    .primary,
+    .secondary{
+
+        padding:16px;
+
+        font-size:1rem;
+
+    }
+
+    .card{
+
+        padding:24px;
+
+    }
+
+    .card img{
+
+        width:90px;
+
+        height:90px;
+
+        margin:auto;
+
+        margin-bottom:18px;
+
+    }
+
+    .heart-big{
+
+        font-size:4rem;
+
+    }
+
+    #musicToggle{
+
+        width:54px;
+
+        height:54px;
+
+        font-size:1.2rem;
+
+    }
+
+}
+
+
+/* ==========================================
+   VERY SMALL DEVICES
+========================================== */
+
+@media (max-width:360px){
+
+    h1{
+
+        font-size:1.6rem;
+
+    }
+
+    .container{
+
+        padding:18px;
+
+    }
+
+}
+
+
+/* ==========================================
+   LANDSCAPE PHONES
+========================================== */
+
+@media (max-height:500px){
+
+    body{
+
+        padding:20px;
+
+        align-items:flex-start;
+
+    }
+
+    .container{
+
+        margin:20px auto;
+
+        min-height:auto;
+
+    }
+
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+button:focus-visible{
+
+    outline:3px solid #ff4ea3;
+
+    outline-offset:4px;
+
+}
+
+.date-card input:focus + span{
+
+    border-color:#ff5ca8;
+
+}
+
+
+/* ==========================================
+   REDUCE MOTION
+========================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    *,
+    *::before,
+    *::after{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
+
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print{
+
+    body{
+
+        background:white;
+
+    }
+
+    .music-player,
+    #floating-hearts,
+    #confetti-container{
+
+        display:none;
+
+    }
+
+}
+
+
+/* ==========================================
+   FINAL POLISH
+========================================== */
+
+.page{
+
+    min-height:560px;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+}
+
+.page.active{
+
+    display:flex;
+
+}
+
+button{
+
+    user-select:none;
+
+}
+
+.card{
+
+    cursor:default;
+
+}
+
+.card p{
+
+    color:#666;
+
+}
+
+.date-card span{
+
+    user-select:none;
+
+}
+
+.container{
+
+    transition:.35s ease;
+
+}
+
+.primary:hover{
+
+    letter-spacing:.5px;
+
+}
+
+.secondary:hover{
+
+    background:#fff7fb;
+
+}
+
+.music-player{
+
+    transition:.3s;
+
+}
+
+.music-player:hover{
+
+    transform:scale(1.08);
+
+}

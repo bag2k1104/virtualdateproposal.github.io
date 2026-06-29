@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Virtual Date ❤️</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<script>
+  emailjs.init("aIuCaiDfdy9dKtk72");
+</script>
+
+<body>
+
+<div id="floating-hearts"></div>
+<div id="confetti-container"></div>
+
+<div class="container">
+
+<!-- ================================= -->
+<!-- PAGE 1 -->
+<!-- ================================= -->
+
+<section class="page active" id="page1">
+
+    <h1>I Want a Virtual Date with You ❤️</h1>
+
+    <p>
+        This is my way of making up to you.
+        <br><br>
+        Please say yes? 🥺
+    </p>
+
+    <div class="button-group">
+        <button class="primary next" data-next="page2">Okay!</button>
+        <button class="primary next" data-next="page2">Yes!</button>
+        <button class="primary next" data-next="page2">Sure!</button>
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 2 -->
+<!-- ================================= -->
+
+<section class="page" id="page2">
+
+    <h1>I Knew You'd Say Yes! 💕</h1>
+
+    <p>
+        Now all you have to do is choose our virtual date.
+    </p>
+
+    <div class="date-picker">
+
+        <label class="date-card">
+
+            <input
+                type="radio"
+                name="date"
+                value="Friday 9:00 PM - July 3">
+
+            <span>
+                🌙 Friday
+                <br>
+                9:00 PM
+                <br>
+                July 3
+            </span>
+
+        </label>
+
+        <label class="date-card">
+
+            <input
+                type="radio"
+                name="date"
+                value="Saturday 8:00 AM - July 4">
+
+            <span>
+                ☀ Saturday
+                <br>
+                8:00 AM
+                <br>
+                July 4
+            </span>
+
+        </label>
+
+    </div>
+
+    <button
+        id="dateProceed"
+        class="primary">
+
+        Proceed →
+    </button>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 3 -->
+<!-- ================================= -->
+
+<section class="page" id="page3">
+
+    <h1>Thank You, Love ❤️</h1>
+
+    <p>
+        I'm really sorry for making you feel that way.
+    </p>
+
+    <p>
+        I promise I'll make time on weekends so we can have virtual dates together.
+    </p>
+
+    <p>
+        I love you so much.
+    </p>
+
+    <h2>Will you forgive me? 🥺</h2>
+
+    <div class="button-group">
+
+        <button
+            class="primary next"
+            data-next="page4">
+
+            Forgive ❤️
+
+        </button>
+
+        <button
+            id="noButton"
+            class="secondary">
+
+            No 😤
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 4 -->
+<!-- ================================= -->
+
+<section class="page" id="page4">
+
+    <h1>🎉 YAY!! 🎉</h1>
+
+    <h2>THANK YOUUUUUU LOVEEE ❤️❤️❤️</h2>
+
+    <p>
+
+        Your answer means so much to me.
+
+    </p>
+
+    <button
+        class="primary next"
+        data-next="page5">
+
+        See What We'll Do →
+
+    </button>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 5 -->
+<!-- ================================= -->
+
+<section class="page" id="page5">
+
+    <h1>Our Date Plan ❤️</h1>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="assets/games.svg">
+
+            <h3>🎮 Play Games</h3>
+
+            <p>
+
+                Let's play Portal 2,
+                Fears to Fathom,
+                or anything you'd like!
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="assets/quiz.svg">
+
+            <h3>❓ Quiz Each Other</h3>
+
+            <p>
+
+                I prepared 20 fun questions
+                for us to answer together.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="assets/snacks.svg">
+
+            <h3>🍿 Mystery Snacks</h3>
+
+            <p>
+
+                We'll each buy snacks we've
+                never tried before and
+                rate them together!
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- <p>Did you check them out?</p> -->
+
+    <button
+        class="primary next"
+        data-next="page6">
+
+        Click Me ❤️
+
+    </button>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 6 -->
+<!-- ================================= -->
+
+<section class="page" id="page6">
+
+    <h1>OKAY, LOVE! ❤️</h1>
+
+    <p>
+
+        Thank you for forgiving me and accepting the date.
+
+    </p>
+
+    <p>
+
+        I'm really looking forward to spending time with you.
+
+    </p>
+
+    <h2>I LOVE YOU SO MUCH ❤️</h2>
+
+    <div class="heart-big">
+
+        ❤️
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 7 -->
+<!-- ================================= -->
+
+<section class="page" id="page7">
+
+    <h1>That Makes Me Sad... 😢</h1>
+
+    <p>
+
+        I hope you'll change your mind.
+
+        <br><br>
+
+        Pleeeaaase?
+
+    </p>
+
+    <div class="button-group">
+
+        <button
+            class="primary next"
+            data-next="page3">
+
+            Change My Mind ❤️
+
+        </button>
+
+        <button
+            class="secondary next"
+            data-next="page8">
+
+            Bahala ka dyan 😤
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 8 -->
+<!-- ================================= -->
+
+<section class="page" id="page8">
+
+    <h1>NOOOOOOOOOOO 😭</h1>
+
+    <p>
+
+        Please just say yes...
+
+        <br><br>
+
+        Pretty please? 🥺❤️
+
+    </p>
+
+    <div class="button-group">
+
+        <button
+            class="primary next"
+            data-next="page9">
+
+            Yes ❤️
+
+        </button>
+
+        <button
+            class="secondary next"
+            data-next="page10">
+
+            No 😤
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 9 -->
+<!-- ================================= -->
+
+<section class="page" id="page9">
+
+    <h1>YESSSSSSSS!! ❤️</h1>
+
+    <p>
+
+        I love you so much!
+
+    </p>
+
+    <p>
+
+        You can continue now.
+
+    </p>
+
+    <button
+        class="primary next"
+        data-next="page3">
+
+        Next →
+
+    </button>
+
+</section>
+
+<!-- ================================= -->
+<!-- PAGE 10 -->
+<!-- ================================= -->
+
+<section class="page" id="page10">
+
+    <h1>OKAY!!!!!!! 😂</h1>
+
+    <p>
+
+        You win... for now.
+
+    </p>
+
+    <p>
+
+        But I'll keep trying until you finally say yes. ❤️
+
+    </p>
+
+    <button
+        class="primary next"
+        data-next="page1">
+
+        Start Again ↺
+
+    </button>
+
+</section>
+
+</div>
+
+<div class="music-player">
+
+    <button id="musicToggle">
+
+        🎵
+
+    </button>
+
+    <audio
+        id="bgMusic"
+        loop>
+
+        <source
+            src="assets/You'll Be in My Heart (Spotify Singles).mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+</div>
+
+<script src="js/confetti.js"></script>
+<script src="js/hearts.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
